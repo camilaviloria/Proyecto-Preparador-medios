@@ -120,7 +120,7 @@ def main():
         sys.exit(1)
 
     # 1. Pedir la ISO
-    ruta_iso = input("Ingresa la ruta completa del archivo ISO (ej: C:\\PreparadorUSB\\imagenes_prueba\\prueba.iso): ").strip('"')
+    ruta_iso = input("Ingresa la ruta completa del archivo ISO (ej: C:\\Users\\camila13\\OneDrive\\Desktop\\Proyecto-Preparador-medios\\preparadorUSB\\imagenes_prueba\\prueba.iso): ").strip('"')
     info_iso = analizar_imagen(ruta_iso)
     if not info_iso: return
 
