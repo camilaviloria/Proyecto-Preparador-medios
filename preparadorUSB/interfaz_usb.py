@@ -8,10 +8,6 @@ import sys
 import time
 import shutil
 
-# ==========================================
-# LÓGICA DEL MOTOR
-# ==========================================
-
 def es_administrador():
     try:
         return ctypes.windll.shell32.IsUserAnAdmin() != 0
@@ -56,10 +52,6 @@ def extraer_iso_7z(ruta_iso, letra_destino):
     except Exception as e:
         print(f"[ERROR] Falló la extracción: {e}")
         return False
-
-# ==========================================
-# INTERFAZ GRÁFICA (GUI)
-# ==========================================
 
 class PreparadorUSBApp:
     def __init__(self, root):
